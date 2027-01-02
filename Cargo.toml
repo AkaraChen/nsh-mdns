@@ -18,7 +18,7 @@ nsh = ["dep:nsh-core"]
 
 [dependencies]
 thiserror = "2"
-nsh-core = { version = "0.11", optional = true }
+nsh-core = { version = "0.12", optional = true }
 
 # Apple platforms browse with the system's DNS-SD (Bonjour): on iOS an app may not send multicast
 # itself without an entitlement Apple grants on request, and Bonjour needs none.

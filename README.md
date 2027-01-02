@@ -44,7 +44,7 @@ Add the dependency to the app's `nsh.json`:
 }
 ```
 
-It requires nsh 0.10 or later.
+This Eta branch targets nsh 0.12.x.
 
 On iOS and macOS, list every service type the app browses in `NSBonjourServices`, in the app's own `nsh.json`.
 
